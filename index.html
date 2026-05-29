@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Agam Multazam — Portfolio</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="shortcut icon" href="assets/img/favicon.svg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Lora:ital,wght@0,400;1,400;1,500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <a href="#top" class="nav-logo" aria-label="Agam Multazam">
+      <svg class="logo-svg" width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <!-- outer square with rounded corners -->
+        <rect width="36" height="36" rx="9" fill="var(--logo-bg)" stroke="var(--logo-border)" stroke-width="1"/>
+        <!-- A -->
+        <path d="M7 26 L12 10 L17 26 M9 21 H15" stroke="var(--logo-text)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+        <!-- M -->
+        <path d="M19 26 L19 10 L24 19 L29 10 L29 26" stroke="var(--logo-accent)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      </svg>
+    </a>
+    <div class="nav-right">
+      <ul>
+        <li><a href="#about">about</a></li>
+        <li><a href="#work">work</a></li>
+        <li><a href="#contact">contact</a></li>
+      </ul>
+      <button id="themeToggle" class="theme-btn" aria-label="toggle theme">
+        <i id="themeIcon" class="fas fa-moon"></i>
+      </button>
+      <button id="hamburger" class="hamburger" aria-label="menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div id="mobileMenu" class="mobile-menu">
+    <button id="closeMenu" class="close-btn"><i class="fas fa-times"></i></button>
+    <nav class="mobile-nav">
+      <a href="#about" class="mobile-link">about</a>
+      <a href="#work" class="mobile-link">work</a>
+      <a href="#contact" class="mobile-link">contact</a>
+    </nav>
+  </div>
+
+  <!-- HERO -->
+  <section id="top" class="hero">
+
+    <!-- Floating clock widget (top-right of hero) -->
+    <div class="hero-widget">
+      <div class="widget-time" id="widgetTime">00:00</div>
+      <span class="widget-sep">·</span>
+      <div class="widget-date" id="widgetDate">Mon, 01 Jan</div>
+    </div>
+    <div class="hero-text">
+      <p class="hero-eyebrow">hey, i'm</p>
+      <h1 class="hero-name">Agam<br><em>Multazam</em></h1>
+      <p class="hero-role"><span id="typing"></span><span class="cursor">_</span></p>
+      <p class="hero-bio">
+        I build things that (mostly) work. Currently obsessed with automation,
+        AI workflows, and making the web feel a little less boring.
+      </p>
+      <div class="hero-actions">
+        <a href="#work" class="btn-main">see my work ↓</a>
+        <a href="assets/cv/Curriculum Vitae AGAM MULTAZAM (1).pdf" download class="btn-ghost">
+          download cv
+        </a>
+      </div>
+    </div>
+    <div class="hero-photo">
+      <div class="photo-frame">
+        <img src="assets/img/Profile Porto.jpeg" alt="Agam Multazam" />
+      </div>
+      <div class="photo-badge">available for work ✦</div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="about reveal">
+    <div class="about-header">
+      <span class="section-label">// about</span>
+      <h2>A bit about me</h2>
+    </div>
+    <div class="about-body">
+      <div class="about-text">
+        <p style="text-align: justify;">
+          a graduate of Informatics Engineering from Pamulang University, with professional experience in enterprise information systems, 
+          ERP operations, and IT service management. I completed a 6-month internship in Procurement Governance &amp; Support at PT Pertamina (Persero), where I supported governance processes, 
+          system administration, and operational documentation related to procurement activities within a corporate environment. Currently, I work at PT Pertamina (Persero) as an ERP Operation & Maintenance professional, 
+          responsible for monitoring and maintaining ERP system performance, handling incidents and service requests through BMC Remedy ticketing system, and ensuring system availability in accordance with business needs and SLA standards. 
+          I possess strong technical skills in ERP support, ITSM processes, data analysis, and web analysis, and I am experienced in working with structured workflows, cross-functional teams, and data-driven reporting to support operational efficiency, 
+          system reliability, and continuous service improvement in large-scale enterprise environments.
+        </p>
+        <div class="about-stack">
+          <span>BMC Helix ITSM</span>
+          <span>BMC Remedy Ticketing System</span>
+          <span>BMC Remedy Administration</span>
+          <span>REST APIs</span>
+          <span>ERP Systems</span>
+          <span>Data Analyst</span>
+        </div>
+      </div>
+      <div class="about-stats">
+        <div class="stat">
+          <span class="stat-num">Current Work</span>
+          <span class="stat-label">System Operation at PT Pertamina (Persero)</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num">6 Months (Internship)</span>
+          <span class="stat-label">Procurement at PT Pertamina (Persero)</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num">∞</span>
+          <span class="stat-label">tabs open at once</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORK -->
+  <section id="work" class="work reveal">
+    <div class="section-header">
+      <span class="section-label">// work</span>
+      <h2>Things I've built</h2>
+    </div>
+
+    <div class="projects">
+
+      <article class="project-card">
+        <div class="project-meta">
+          <span class="project-num">01</span>
+          <span class="project-year">2024</span>
+        </div>
+        <div class="project-content">
+          <h3>Vendor Performance Automation</h3>
+          <p>
+            Sick of copy-pasting vendor data every week, so I built a workflow
+            that syncs and reports it automatically. Saved ~3 hours per week.
+          </p>
+          <div class="project-tags">
+            <code>Python</code><code>API</code><code>Automation</code>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div class="project-meta">
+          <span class="project-num">02</span>
+          <span class="project-year">2025</span>
+        </div>
+        <div class="project-content">
+          <h3>This Portfolio</h3>
+          <p>
+            Built from scratch. No templates, no frameworks — just HTML, CSS, and
+            a lot of tweaking at 1am. You're looking at it right now.
+          </p>
+          <div class="project-tags">
+            <code>HTML</code><code>CSS</code><code>JS</code>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div class="project-meta">
+          <span class="project-num">03</span>
+          <span class="project-year">2025</span>
+        </div>
+        <div class="project-content">
+          <h3>AI Workflow Explorer</h3>
+          <p>
+            Experimenting with LLMs and AI tools to speed up repetitive dev tasks.
+            Still figuring out what's actually useful vs. just cool.
+          </p>
+          <div class="project-tags">
+            <code>AI</code><code>LLM</code><code>Python</code>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience" class="experience reveal">
+    <div class="section-header">
+      <span class="section-label">// experience</span>
+      <h2>Where I've worked</h2>
+    </div>
+
+    <div class="timeline">
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-body">
+          <div class="tl-top">
+            <h3>ERP Operation &amp; Maintenance at PT Pertamina (Persero)</h3>
+            <span class="tl-date">2025 — present</span>
+          </div>
+          <p>Managing and maintaining ERP systems, automating repetitive ops tasks, and keeping things from breaking.</p>
+        </div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-body">
+          <div class="tl-top">
+            <h3>Procurement Governance &amp; Support at PT Pertamina (Persero)</h3>
+            <span class="tl-date">2022 — 2023 · 6 months</span>
+          </div>
+          <p>Internship. Learned how procurement actually works, and how much of it could be automated.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact reveal">
+    <div class="section-header">
+      <span class="section-label">// contact</span>
+      <h2>Let's talk</h2>
+    </div>
+
+    <div class="contact-body">
+      <p class="contact-intro">
+        I'm open to new opportunities, collabs, or just a good conversation about tech.
+        Drop me a message — I usually reply within a day.
+      </p>
+
+      <a href="mailto:agammultazam5@gmail.com" class="email-link">
+        agammultazam5@gmail.com <span>→</span>
+      </a>
+
+      <div class="social-row">
+        <a href="https://github.com/BotTabless" target="_blank" rel="noopener">
+          <i class="fab fa-github"></i> GitHub
+        </a>
+        <a href="https://linkedin.com/in/agam-multazam-a41158229/" target="_blank" rel="noopener">
+          <i class="fab fa-linkedin"></i> LinkedIn
+        </a>
+        <a href="https://instagram.com/agmltzm" target="_blank" rel="noopener">
+          <i class="fab fa-instagram"></i> Instagram
+        </a>
+      </div>
+
+      <!-- CV Download -->
+      <div class="cv-block">
+        <div class="cv-info">
+          <i class="fas fa-file-alt"></i>
+          <div>
+            <strong>Curriculum Vitae</strong>
+            <span>PDF · Updated 2026</span>
+          </div>
+        </div>
+        <a href="assets/cv/Curriculum Vitae AGAM MULTAZAM (1).pdf" download class="btn-main">
+          Download
+        </a>
+      </div>
+
+      <!-- Owner upload (hidden) -->
+      <div class="owner-area">
+        <button id="ownerToggle" class="owner-toggle">
+          <i class="fas fa-lock"></i>
+        </button>
+        <div id="ownerGate" class="owner-gate hidden">
+          <input type="password" id="ownerPassword" placeholder="password" autocomplete="off" />
+          <button id="ownerLogin" class="btn-main">unlock</button>
+          <p id="ownerError" class="owner-error hidden">wrong password</p>
+        </div>
+        <div id="uploadPanel" class="upload-panel hidden">
+          <label for="cvUpload" class="upload-label">
+            <i class="fas fa-cloud-upload-alt"></i> choose new CV file
+          </label>
+          <input type="file" id="cvUpload" accept=".pdf,.doc,.docx">
+          <p id="uploadStatus"></p>
+          <button id="ownerLogout" class="owner-logout">lock <i class="fas fa-lock"></i></button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <span>agam multazam · 2026</span>
+    <span class="footer-note">built by hand, not by template</span>
+  </footer>
+
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
